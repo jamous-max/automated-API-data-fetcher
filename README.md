@@ -37,3 +37,7 @@ This project is a learning project to practice working with APIs, cleaning data,
 - Future versions will include multiple APIs, CSV export, reporting, and scheduling  
 
 Last updated: February 2026
+
+## Copyright and usage
+
+Copyright (c) 2026 Ola Jamous (GitHub: @jamous-max). All rights reserved. See [LICENSE](LICENSE).
